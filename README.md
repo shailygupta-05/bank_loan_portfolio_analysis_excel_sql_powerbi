@@ -1,191 +1,256 @@
-## 🏦 Bank Loan Portfolio Analysis | Excel , SQL , Power BI
+# Bank Loan Portfolio Analysis | Excel, SQL & Power BI
 
-### OBJECTIVE
-To analyze consumer bank loan data end-to-end using Excel , SQL , and Power BI and deliver actionable insights on portfolio growth, credit risk, repayment performance, and borrower characteristics for data-driven lending decisions.
+An end-to-end data analysis project exploring historical consumer loan records to understand portfolio growth, credit risk, repayment performance and borrower characteristics.
 
----
-###  TABLE OF CONTENTS
-- [Project Overview](#project-overview)
-- [Problem Statement](#problem-statement)
-- [Dataset](#dataset)
-- [Tools & Technologies](#tools--technologies)
-- [Dashboards](#dashboards)
-- [Business Insights & Key Findings](#business-insights--key-findings)
-- [Recommendations](#recommendations)
-- [Result & Conclusion](#result--conclusion)
-- [Author](#author)
+## Project Overview
 
----
-### PROJECT OVERVIEW
-This project analyzes a bank loan portfolio using a complete analytics workflow:
-This project presents an end-to-end Bank Loan Portfolio Analysis . It delivers actionable insights across the full lending lifecycle — from loan issuance and credit risk to repayment performance and borrower demographics.
-The solution is organized into five interactive dashboards, enabling stakeholders to monitor portfolio health, identify risks, track financial performance, and understand customer characteristics.
-Five Pages were built:
- -  Index Page — Interactive navigation hub
- -  Overview Analysis — Portfolio summary
- -  Credit Risk Analysis — Default & risk drivers
- -  Loan Performance Analysis — Repayment & collections
- -  Borrower Profile Analysis — Customer demographics
+This project analyzes approximately 40,000 consumer loan records from 2007 to 2011 using Microsoft Excel, SQL (MySQL) and Power BI.
 
-These dashboards provide a comprehensive 360° view of the lending portfolio from loan issuance to repayment outcomes.
+The interactive Power BI dashboard consists of one navigation page and four analytical pages, each containing four KPI cards and four charts.
 
----
-### PROBLEM STATEMENT
-Banks generate large volumes of loan data, but without analysis it is difficult to understand:
-• How the loan portfolio is growing  
-• Which borrowers are high risk  
-• How much money is recovered  
-• Which segments drive defaults  
-• Who the typical customers are  
+## Objectives
 
-This project converts raw loan data into insights for risk management and strategic decision-making.
+- Analyze overall loan portfolio performance.
+- Identify loan issuance trends across years, states and loan purposes.
+- Evaluate credit risk based on credit grades, loan purposes and loan terms.
+- Analyze funded amounts, principal repayments and interest received.
+- Understand borrower characteristics and financial profiles.
 
----
-### DATASET
-**Dataset:** Consumer Bank Loan Data  
-**Domain:** Banking / Financial Services  
-**Type:** Loan Portfolio Data  
-Includes:
-- Consumer loan portfolio dataset
-- ~40K loan records
-- Multi-year historical data (2007–2011)
-- Includes borrower attributes, loan terms, repayment status, and financial indicators
- ---
-### TOOLS & TECHNOLOGIES
+## Dataset
 
-• Microsoft Excel — Data understanding & validation  
-• SQL (MySQL) — Data loading, integration, analysis  
-• Power BI — Visualization & dashboard development  
-#### METHODS & WORKFLOW -
-- Data Understanding (Excel)  - Explored dataset structure, financial terms, and data distributions.
-- Data Preparation (Excel → CSV)  - Cleaned data and converted files for database import.
-- Data Integration (SQL)  - Loaded multiple files, joined tables, and created a master finance table.
-- Data Analysis (SQL)  - Validated KPIs, calculated aggregates, and identified trends.
-- Visualization (Power BI) - Built interactive dashboards with KPIs, filters, and navigation.
+- **Domain:** Banking and Financial Services
+- **Loan Records:** Approximately 40,000
+- **Loan Issue Period:** 2007–2011
+- **Source:** Two finance datasets integrated into a master table.
 
----
-## DASHBOARDS
-INDEX / NAVIGATION
+The dataset includes information related to loan amounts, funded amounts, interest rates, loan status, credit grades, annual income, employment length and repayment details.
 
-![image alt](https://github.com/shailygupta-05/bank_loan_portfolio_analysis_excel_sql_powerbi/blob/6acba4828834ed5628f2af003b1a1d8f7326ae7b/image/Index%20Page.png)
-Provides buttons to navigate across all dashboards.
+## Tools & Technologies
 
----
-### PORTFOLIO OVERVIEW
-![image alt](https://github.com/shailygupta-05/bank_loan_portfolio_analysis_excel_sql_powerbi/blob/ccf5fc47699a9827ac8856e0c0380c62d63902bb/image/Overview.png)
+| Tool | Purpose |
+|---|---|
+| Microsoft Excel | Data exploration, preparation and validation |
+| MySQL | Data integration, SQL queries and KPI analysis |
+| Power BI | Interactive dashboards and data visualization |
+| DAX | KPI calculations and analytical measures |
 
-Includes:
+## Project Workflow
 
-• KPIs — Total Loan Issued (446M),Total Funded Amount (435M), Loan Applications (40K), Avg Interest Rate (12.02%), Avg Income (68.97K)  
-• Loan Issuance Trend (2007–2011)  
-• Top States by Loan Amount  
-• Loan Amount by Purpose  
-• Loans by Credit Grade  
-• Interactive slicers  
+1. Data exploration and preparation using Excel.
+2. Integration of finance datasets using SQL.
+3. Creation of a master table and execution of analytical queries.
+4. Data visualization and DAX measure creation in Power BI.
+5. Dashboard development and identification of business insights.
 
-**Key Insights**
- -  Top lending states: CA, NY, TX dominate issuance volume
- - Loan issuance grew sharply from 2M (2007) → 261M (2011) — over 130× growth
- - Debt consolidation is the primary borrowing reason (~60M)
- - Most borrowers fall in Grade B & A, indicating generally good credit quality
- - Lower grades (F, G) represent a small share of the portfolio
+## Key Performance Indicators
 
- Business Meaning:
-The bank experienced rapid portfolio expansion while maintaining relatively strong borrower quality.
+### Portfolio Overview
 
----
-### CREDIT RISK ANALYSIS
-![image alt](https://github.com/shailygupta-05/bank_loan_portfolio_analysis_excel_sql_powerbi/blob/528a09ede4bc5f25ad2c207e1b2b1bc2b5872ab8/image/Risk%20Analysis.png)
+| KPI | Value |
+|---|---:|
+| Total Loan Amount | 446M |
+| Total Funded Amount | 435M |
+| Total Loan Applications | 40K |
+| Average Interest Rate | 12.02% |
 
-Includes:
+### Credit Risk Analysis
 
-• KPIs — Default Rate (14.17%), Charged-Off Loans (6K), Charged-Off Amount (68M), Avg DTI (13.32%), Avg Revol Util (48.83%)  
-• Default Risk by Credit Grade  
-• Default Risk by Purpose  
-• Default Risk by Loan Term  
-• Charged-Off Amount by Grade  
-• Loan Status Distribution  
+| KPI | Value |
+|---|---:|
+| Charged Off Rate | 14.17% |
+| Charged Off Loans | 6K |
+| Loan Amount (Charged Off) | 68M |
+| Average DTI | 13.32% |
 
-**Insights**
- - Default by Grade: - G: 35.07% | F: 31.08% | A: 6.17%
- - Longer loans riskier:- 60-month loans = 67% of risk exposure
- - High-risk purposes:- Small business, renewable energy, education
- - Loan status mix:- Current 80.83% | Charged-off 16.38%
+### Loan Performance Analysis
 
- Credit quality strongly predicts default probability.
- 
- ---
-### LOAN PERFORMANCE ANALYSIS
-![image alt](https://github.com/shailygupta-05/bank_loan_portfolio_analysis_excel_sql_powerbi/blob/ea24b19112afe7d8e07ee6bb8023d2d2f47158b5/image/Performance%20Analysis.png)
+| KPI | Value |
+|---|---:|
+| Total Funded Amount | 435M |
+| Total Amount Received | 483M |
+| Principal Received | 388.96M |
+| Interest Received | 90M |
 
-Includes:
+### Borrower Profile Analysis
 
-• KPIs — Total Funded Amount (435M), Amount Received (483M), Outstanding Principal (46M), Interest Received (90M), Collection Rate (111%)  
-• Principal vs Interest Over Time  
-• Funded vs Received Trend  
-• Amount Received by Loan Status  
-• Outstanding Principal by Grade  
+| KPI | Value |
+|---|---:|
+| Total Customers | 40K |
+| Average Annual Income | 68.97K |
+| Average Loan Amount | 11.22K |
+| Average DTI | 13.32% |
 
-**Performance Insights**
-- Portfolio generated returns above principal (interest income)
-- Recoveries scaled with growth: 2M → 286M (2007–2011)
-- Fully paid loans contribute 86.87% of recovered funds
-- Highest remaining exposure in mid-risk grades (B–D)
+**Note:** K represents thousand and M represents million. Figures are rounded as displayed in the dashboard.
 
- Lending strategy produced strong profitability despite defaults.
- 
- ---
-### BORROWER PROFILE ANALYSIS
-![image alt](https://github.com/shailygupta-05/bank_loan_portfolio_analysis_excel_sql_powerbi/blob/201822b39f33129bbe22ef928d20349cfb864e6e/image/Customer%20Analysis.png)
+## Dashboard Preview
 
-Includes:
+### 1. Index Page
 
-• KPIs — Total Customers (40K), Avg Income (68.97K), Avg Interest (12.02%), Avg DTI (13.32%), Avg Revol Util (48.83%)  
-• Home Ownership Distribution  
-• Verification Status Distribution  
-• Loan Purpose Distribution  
-• Employment Length Distribution  
+Provides easy navigation between the four analytical dashboard pages.
 
-**Insights**
-- Housing status: - Rent 52.56% | Mortgage 39.4% | Own 7.79%
-- Verification: - Not Verified 42.6% | Verified 32.25%
-- Purpose: - Debt consolidation dominates demand
-- Experience: -Largest group: 10+ years (~9K borrowers) Borrowers skew toward renters consolidating existing debt.
- ---
-### BUSINESS INSIGHTS & KEY FINDINGS
-- Loan issuance surged from **2M in 2007 to 261M in 2011**, indicating rapid portfolio expansion. Portfolio expanded aggressively with sustained demand.
-- Debt consolidation dominates borrowing (~60M), showing customers primarily refinance existing debt. 
-- Default risk rises sharply with lower credit grades —   **Grade G (~35%) vs Grade A (~6%)**, over 5× higher risk.  
-- Long-term loans (60 months) represent ~67% of exposure and carry higher risk. So, Default risk concentrated in low credit grades & long-term loans  
-- Charged-off loans account for ~16% of the portfolio, totaling about 68M in losses.  
-- Total amount received (483M) exceeds funded amount (435M), producing a **collection rate of ~111%**, driven by interest income.  
-- Fully paid loans contribute ~87% of recovered funds, indicating strong repayment behavior overall.  
-- Majority of borrowers are renters (~53%), followed by mortgage holders (~39%).  
-- A large share of borrowers are not verified (~43%), representing potential credit risk.So, Significant portion of loans issued without full verification
-- Most customers have long employment history (10+ years), indicating a relatively stable borrower base.
+![Index Page](images/Index%20Page.png)
 
----
-### RECOMMENDATIONS
-• Strengthen underwriting for lower credit grades (E–G).  
-• Closely monitor long-term loans due to higher default exposure.  
-• Improve verification processes to reduce risk from unverified borrowers.  
-• Diversify lending beyond debt consolidation to reduce concentration risk.  
-• Continue leveraging interest income while managing credit losses.  
+### 2. Bank Loan Portfolio Overview
 
----
-### RESULT & CONCLUSION
-This project demonstrates a complete financial analytics pipeline from raw data to executive insights. It enables organizations to:
-- Understand portfolio growth  
-- Identify high-risk segments  
-- Measure repayment performance  
-- Evaluate profitability  
-- Analyze borrower characteristics  
-- Support strategic lending decisions  
----
-### AUTHOR
-**Name:** Shaily Gupta  
-**Email:** shailygupta2529@gmail.com  
-**LinkedIn:** https://www.linkedin.com/in/shailygupta05/
+Provides an overall summary of loan issuance, funding and loan distribution.
 
----
-Thank you for viewing this project!
+![Portfolio Overview](images/Overview.png)
+
+**Visualizations:**
+
+- Top 10 States by Loan Amount
+- Loan Issuance Trend
+- Loan Amount by Purpose
+- Loans by Grade
+
+**Interactive Filters:**
+
+- Credit Grade
+- Loan Purpose
+- State
+- Loan Status
+- Loan Term
+
+### 3. Credit Risk Analysis
+
+Identifies historical charge-off patterns across different loan categories.
+
+![Credit Risk Analysis](images/Risk%20Analysis.png)
+
+**Visualizations:**
+
+- Charged Off Rate by Credit Grade
+- Charged Off Loan Amount by Grade
+- Charged Off Rate by Loan Purpose
+- Charged Off Rate by Loan Term
+
+### 4. Loan Performance Analysis
+
+Evaluates loan funding, repayment performance and interest received.
+
+![Loan Performance Analysis](images/Performance%20Analysis.png)
+
+**Visualizations:**
+
+- Principal vs Interest
+- Funded vs Received Over Time
+- Amount Received by Loan Status
+- Unrepaid Funded Principal by Grade
+
+### 5. Borrower Profile Analysis
+
+Provides insights into borrowers' financial and employment characteristics.
+
+![Borrower Profile Analysis](images/Customer%20Analysis.png)
+
+**Visualizations:**
+
+- Home Ownership Distribution
+- Loan Purpose Distribution
+- Employment Length
+- Verification Status
+
+## Dashboard Features
+
+- Interactive KPI cards and visualizations.
+- Consistent layout across all analytical pages.
+- Centralized slicers on the Overview page.
+- Synced filters for credit grade, loan purpose, state and loan term.
+- Loan status filter restricted to the Overview page.
+- Page navigation buttons.
+- DAX-based KPI calculations.
+
+## Key Findings
+
+### Portfolio Overview
+
+- Total loan amount increased from approximately 2M in 2007 to 261M in 2011.
+- California recorded the highest loan amount among the states.
+- Debt consolidation was the leading loan purpose.
+- Grade B had the highest number of loan records, at approximately 12K.
+
+### Credit Risk
+
+- The overall observed charged-off rate was 14.17%.
+- Grade G recorded the highest charged-off rate of 31.96%, while Grade A recorded the lowest rate of 5.97%.
+- The charged-off rate for 60-month loans was 22.60%, compared to 11.09% for 36-month loans.
+- Small-business loans recorded the highest charged-off rate by loan purpose, at 25.98%.
+- Grade B had the highest original loan amount associated with charged-off loans, at approximately 15.5M.
+
+### Loan Performance
+
+- The total funded amount was approximately 435M, while the total amount received was 483M.
+- Principal received amounted to 388.96M, and interest received was approximately 90M.
+- Fully paid loans contributed 86.87% of the total amount received.
+- Grade C recorded the highest unrepaid funded principal, at approximately 10M.
+
+### Borrower Profile
+
+- The average annual income was approximately 68.97K.
+- The average loan amount was approximately 11.22K.
+- Renters represented 47.58% of the home ownership distribution, followed by mortgage holders at 44.46%.
+- Approximately 8.9K customers had an employment length of 10 years or more.
+- Approximately 42.60% of the verification-status distribution was not verified.
+
+## Business Recommendations
+
+- Monitor credit grades and loan terms with higher historical charged-off rates.
+- Review loan performance across different borrowing purposes.
+- Track principal repayments and interest received separately.
+- Monitor unrepaid funded principal across credit grades.
+- Analyze borrower income, employment and verification characteristics alongside repayment outcomes.
+
+## Limitations
+
+- The analysis is based on historical loan data and does not predict future defaults.
+- Charged-off loan amount represents the original loan amount of charged-off records, not the actual financial loss.
+- Unrepaid funded principal may include amounts associated with charged-off loans.
+- Total amount received should not be interpreted as net profit.
+- Performance trends are grouped by loan issue year rather than actual payment year.
+
+## Repository Structure
+
+```text
+bank_loan_portfolio_analysis_excel_sql_powerbi/
+│
+├── dashboard/
+├── data/
+├── images/
+│   ├── Index Page.png
+│   ├── Overview.png
+│   ├── Risk Analysis.png
+│   ├── Performance Analysis.png
+│   └── Customer Analysis.png
+├── report/
+├── scripts/
+└── README.md
+```
+
+| Folder | Description |
+|---|---|
+| [dashboard](dashboard/) | Power BI dashboard and DAX documentation |
+| [data](data/) | Source finance datasets |
+| [images](images/) | Dashboard screenshots |
+| [report](report/) | Project report |
+| [scripts](scripts/) | SQL scripts and analytical queries |
+
+## How to Use
+
+1. Download or clone this repository.
+2. Explore the source datasets.
+3. Execute the SQL scripts in MySQL.
+4. Open the Power BI dashboard using Power BI Desktop.
+5. Configure the data source connection if a refresh is required.
+6. Explore the dashboard using filters and navigation buttons.
+
+## Conclusion
+
+This project demonstrates the use of Excel, SQL and Power BI to transform raw financial data into meaningful business insights through data preparation, analysis, DAX calculations and interactive dashboard development.
+
+## Author
+
+**Shaily Gupta**
+
+Data Analyst | Excel | SQL | Power BI
+
+[GitHub](https://github.com/shailygupta-05)
