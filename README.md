@@ -322,7 +322,7 @@ bank_loan_portfolio_analysis_excel_sql_powerbi/
 ├── dashboard/
 │   └── Power BI Dashboard
 │
-├── data/
+├── dataset/
 │   └── Finance Datasets
 │
 ├── images/
@@ -343,15 +343,6 @@ bank_loan_portfolio_analysis_excel_sql_powerbi/
 
 ---
 
-## 🚀 How to Use This Project
-
-1. Download or clone the repository.
-2. Explore the datasets available in the `data` folder.
-3. Execute the SQL scripts available in the `scripts` folder.
-4. Open the Power BI dashboard using Power BI Desktop.
-5. Configure the database connection if a data refresh is required.
-6. Explore the interactive filters and analytical dashboard pages.
-7. Refer to the detailed project report for business insights and recommendations.
 
 ---
 
